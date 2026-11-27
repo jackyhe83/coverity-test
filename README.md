@@ -1,2 +1,2 @@
 # coverity-test
-A coerity test
+A coverity test
